@@ -1,0 +1,38 @@
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple Text Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toolbar">
+    <button id="open" title="Open file">Open</button>
+    <button id="save" title="Save file">Save</button>
+    <button id="exportMd" title="Export as Markdown">Export MD</button>
+    <input id="search" placeholder="Find... (press Enter for next)" />
+    <button id="prev" title="Previous match">◀</button>
+    <button id="next" title="Next match">▶</button>
+    <label class="opt"><input type="checkbox" id="case"> Case-sensitive</label>
+    <span id="count">0 matches</span>
+    <span class="separator">|</span>
+    <input id="wordSearch" placeholder="Find word..." />
+    <button id="wordPrev" title="Previous word">◀</button>
+    <button id="wordNext" title="Next word">▶</button>
+    <span id="wordCount">0 words</span>
+    <input id="fileInput" type="file" accept=".txt,.md,text/*" style="display:none">
+  </div>
+  <div class="container">
+    <textarea id="editor" spellcheck="false" placeholder="Type or paste text here..."></textarea>
+    <div id="resultsPanel" class="results-panel">
+      <div class="results-header">
+        <span>Search Results</span>
+        <button id="closeResults" title="Close">✕</button>
+      </div>
+      <div id="resultsList" class="results-list"></div>
+    </div>
+  </div>
+  <button id="crossFileSearch" title="Search across files (Ctrl+Shift+F)">🔍 Project Search</button>
+  <script src="script.js"></script>
+</body>
+</html>
